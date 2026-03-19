@@ -1,0 +1,20 @@
+{
+    "name": "Student Survey",
+    "short_name": "Survey App",
+    "start_url": "index.html",
+    "disdplay": "standalone",
+    "background_color": "#f5f7fb",
+    "theme-color": "#0d6efd",
+    "icon": [
+        {
+            "src": "192.png",
+            "sizes": "192x192",
+            "type": "images/png"
+        },
+        {
+            "src": "512.png",
+            "sizes": "512x512",
+            "type": "images/png"
+        }
+    ]
+}
